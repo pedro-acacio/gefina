@@ -1,4 +1,4 @@
-# gefina
+# Gefina
 
 Sistema de gestão de contas a receber.
 
