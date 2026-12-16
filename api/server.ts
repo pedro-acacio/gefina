@@ -1,8 +1,6 @@
-import express from 'express';
-
-import InvoiceRouter from './invoice.route.ts';
-
 import { join } from 'node:path';
+import express from 'express';
+import InvoiceRouter from './invoice.route.ts';
 
 const app = express();
 

@@ -1,5 +1,5 @@
-import { InvoiceStatus } from './invoiceType.ts';
+import type { InvoiceStatus } from './invoiceType.ts';
 
 export function statusLabel(status: InvoiceStatus): string {
-    return status === 'paid' ? 'Paga' : 'Pendente';
+  return status === 'paid' ? 'Paga' : 'Pendente';
 }
