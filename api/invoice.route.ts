@@ -1,16 +1,16 @@
-import { Router } from "express";
+import { Router } from 'express';
 
-import { findAllInvoices, findInvoiceById } from "./invoice.service.ts";
+import { findAllInvoices, findInvoiceById } from './invoice.service.ts';
 
 const router = Router();
 
-router.get("/api/invoices", (_request, response) => {
+router.get('/api/invoices', (_request, response) => {
   const invoices = findAllInvoices();
 
   response.status(200).json(invoices);
 });
 
-router.get("/api/invoices/:id", (request, response) => {
+router.get('/api/invoices/:id', (request, response) => {
   const id = Number(request.params.id);
 
   const invoice = findInvoiceById(id);
@@ -19,7 +19,7 @@ router.get("/api/invoices/:id", (request, response) => {
     response.status(404).json({
       error: {
         status: 404,
-        message: "Invoice not found."
+        message: 'Invoice not found.'
       }
     });
 
